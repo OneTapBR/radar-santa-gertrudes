@@ -1,0 +1,36 @@
+{
+  "nome": "Santa Gertrudes",
+  "uf": "SP",
+  "slug": "santa-gertrudes-sp",
+  "titulo_site": "Radar Santa Gertrudes",
+  "sistema": "siscam",
+  "url_base": "https://santagertrudes.siscam.com.br",
+  "posse_inicial": "2025-01-01",
+  "dominio": "",
+  "codigos_tipos": {
+    "140": "Indicações",
+    "141": "Moções",
+    "136": "Projetos de Decreto Legislativo",
+    "138": "Projetos de Emenda à Lei Orgânica",
+    "134": "Projetos de Lei",
+    "135": "Projetos de Lei Complementar",
+    "137": "Projetos de Resolução",
+    "139": "Requerimentos"
+  },
+  "siscam": {
+    "modulo": 8,
+    "id_proposituras": 80,
+    "id_subdocumentos": 87,
+    "tipo_resposta": 129
+  },
+  "mesclar_autores": {},
+  "prazo_resposta_dias": 30,
+  "repositorio": "https://github.com/OneTapBR/radar-santa-gertrudes",
+  "tce_sp": "santa-gertrudes",
+  "prefeito": {
+    "nome": "",
+    "partido": "",
+    "foto": ""
+  },
+  "subsidios": {}
+}
